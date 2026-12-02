@@ -1,0 +1,51 @@
+<section id="tab-formes" class="panel active">
+  <div class="panel-head">
+    <h1 data-index="01 · Collection">Bibliothèque de formes</h1>
+    <p>Plus de 100 symboles graphiques — polygones, étoiles, flèches, croix et pictogrammes. Choisissez une forme, personnalisez sa couleur, puis téléchargez-la en SVG ou en PNG.</p>
+  </div>
+  <div class="formes-layout">
+    <div>
+      <div class="toolrow">
+        <input type="text" class="search-input" id="shapeSearch" placeholder="Rechercher une forme (ex. étoile, flèche, croix…)" />
+      </div>
+      <div class="toolrow" id="shapeCats"></div>
+      <div class="shape-grid" id="shapeGrid"></div>
+      <p class="count-label" id="shapeCount"></p>
+    </div>
+    <aside class="editor">
+      <div class="editor-preview" id="editorPreview"></div>
+      <h2 id="editorName">—</h2>
+      <div class="shape-name" id="editorCat">—</div>
+
+      <div class="field">
+        <label for="shapeColor">Couleur de la forme</label>
+        <input type="color" id="shapeColor" value="#2A46FF" />
+      </div>
+
+      <div class="field">
+        <label>Fond</label>
+        <div class="seg" id="bgSeg">
+          <button data-bg="transparent" class="active">Transparent</button>
+          <button data-bg="#FFFFFF">Blanc</button>
+          <button data-bg="#111111">Noir</button>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="shapeSize">Taille export (px)</label>
+          <input type="number" class="num-input" id="shapeSize" value="512" min="32" max="4000" step="32" />
+        </div>
+        <div class="field">
+          <label for="shapeFormat">Format</label>
+          <select class="sel-input" id="shapeFormat">
+            <option value="svg">SVG</option>
+            <option value="png">PNG</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="downloadBtn">Télécharger</button>
+    </aside>
+  </div>
+</section>

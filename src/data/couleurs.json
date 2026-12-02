@@ -1,0 +1,133 @@
+[
+  {"name":"Rouge","hex":"#D7263D","entries":[
+    {"culture":"France","meaning":"Couleur nationale avec le bleu et le blanc : elle renvoie notamment à Paris et à l’histoire révolutionnaire, et reste un marqueur de l’identité républicaine."},
+    {"culture":"Japon","meaning":"Couleur porte-bonheur dans plusieurs usages traditionnels ; le rouge et le blanc forment aussi une combinaison jugée faste et cérémonielle."},
+    {"culture":"Corée du Sud","meaning":"L’un des cinq tons de l’obangsaek ; il est relié au feu et au sud dans la cosmologie traditionnelle."},
+    {"culture":"Chine","meaning":"Chance, joie et prospérité, notamment lors du Nouvel An et des mariages."},
+    {"culture":"Inde","meaning":"Associé à la célébration, à la fertilité et à certains rites de mariage."}]},
+  {"name":"Bleu","hex":"#2A46FF","entries":[
+    {"culture":"France","meaning":"Couleur nationale avec le blanc et le rouge ; elle est historiquement liée à Paris dans la formation du drapeau tricolore."},
+    {"culture":"Japon","meaning":"Très présent dans les arts textiles et les paysages ; l’indigo (ai) est notamment une couleur traditionnelle majeure."},
+    {"culture":"Corée du Sud","meaning":"L’un des cinq tons de l’obangsaek ; il est relié au bois et à l’est dans la cosmologie traditionnelle."},
+    {"culture":"Occident","meaning":"Souvent associé au calme, à la confiance et au sérieux dans les usages contemporains."},
+    {"culture":"Moyen-Orient","meaning":"Dans plusieurs traditions, le bleu peut avoir une fonction protectrice, notamment contre le mauvais œil."}]},
+  {"name":"Vert","hex":"#1E8E5A","entries":[
+    {"culture":"France","meaning":"Pas de symbolique nationale unique ; le vert renvoie fréquemment à la nature, aux paysages et à l’écologie dans les usages contemporains."},
+    {"culture":"Japon","meaning":"Évoque facilement la végétation et le renouvellement saisonnier ; les nuances inspirées des jeunes feuilles occupent une place importante dans les couleurs traditionnelles."},
+    {"culture":"Corée du Sud","meaning":"Le vert apparaît notamment comme couleur dérivée dans les palettes traditionnelles ; son sens dépend du contexte plutôt que d’un code national unique."},
+    {"culture":"Occident","meaning":"Nature, croissance, espoir ; peut aussi évoquer la jalousie selon les expressions."},
+    {"culture":"Islam","meaning":"Souvent associé au paradis et à la vie dans de nombreuses traditions islamiques."}]},
+  {"name":"Jaune","hex":"#F2B705","entries":[
+    {"culture":"France","meaning":"Pas de symbolique nationale unique ; le jaune est fréquemment associé à la lumière, à l’or et à la visibilité."},
+    {"culture":"Japon","meaning":"Présent dans de nombreuses palettes saisonnières et traditionnelles ; les jaunes végétaux évoquent notamment les couleurs de la nature."},
+    {"culture":"Corée du Sud","meaning":"L’un des cinq tons de l’obangsaek ; il est relié à la terre et au centre dans la cosmologie traditionnelle."},
+    {"culture":"Chine impériale","meaning":"Longtemps associé à l’empereur, au pouvoir et à la noblesse."},
+    {"culture":"Inde","meaning":"Associé au safran, à la connaissance et à la spiritualité dans plusieurs traditions."}]},
+  {"name":"Blanc","hex":"#F4F2EC","entries":[
+    {"culture":"France","meaning":"Couleur historique de la monarchie ; avec le bleu et le rouge, elle forme le drapeau national."},
+    {"culture":"Japon","meaning":"Très lié à la pureté rituelle et aux cérémonies ; le rouge et le blanc constituent aussi une combinaison faste."},
+    {"culture":"Corée du Sud","meaning":"L’un des cinq tons de l’obangsaek ; il est relié au métal et à l’ouest. Le blanc a aussi une forte présence dans l’histoire vestimentaire coréenne."},
+    {"culture":"Chine","meaning":"Traditionnellement associé au deuil et aux funérailles dans de nombreux contextes."},
+    {"culture":"Occident","meaning":"Pureté, innocence et paix ; la symbolique varie selon les contextes religieux et sociaux."}]},
+  {"name":"Noir","hex":"#17181C","entries":[
+    {"culture":"France","meaning":"Associé au deuil, à la sobriété et à l’élégance ; il est aussi très présent dans la mode et les usages formels."},
+    {"culture":"Japon","meaning":"Couleur de formalité et de sobriété, notamment dans certains vêtements traditionnels et cérémoniels."},
+    {"culture":"Corée du Sud","meaning":"L’un des cinq tons de l’obangsaek ; il est relié à l’eau et au nord dans la cosmologie traditionnelle."},
+    {"culture":"Chine","meaning":"Relié à l’eau et au nord dans la cosmologie traditionnelle des cinq éléments."},
+    {"culture":"Égypte antique","meaning":"Associé à la fertilité et à la renaissance, notamment par référence au limon noir du Nil."}]},
+  {"name":"Violet","hex":"#7C3AED","entries":[
+    {"culture":"France","meaning":"Présent dans l’histoire religieuse, artistique et vestimentaire ; il peut évoquer la spiritualité, le prestige ou le deuil selon le contexte."},
+    {"culture":"Japon","meaning":"Historiquement associé aux rangs élevés et à la noblesse ; certaines nuances de violet sont devenues des couleurs emblématiques de la tradition japonaise."},
+    {"culture":"Corée du Sud","meaning":"Le violet n’appartient pas aux cinq couleurs cardinales de l’obangsaek ; ses associations sont donc surtout contextuelles et contemporaines."},
+    {"culture":"Christianisme (Europe)","meaning":"Couleur liturgique liée notamment au Carême et à la pénitence."},
+    {"culture":"Thaïlande","meaning":"Traditionnellement associé au deuil dans certains contextes, notamment pour les veuves."}]},
+  {"name":"Orange","hex":"#F0632B","entries":[
+    {"culture":"France","meaning":"Pas de symbolique nationale unique ; il évoque souvent la chaleur, l’énergie et la créativité dans le design contemporain."},
+    {"culture":"Japon","meaning":"Présent dans les palettes saisonnières et les couleurs naturelles ; ses tons chauds sont particulièrement associés aux feuillages d’automne."},
+    {"culture":"Corée du Sud","meaning":"Couleur secondaire : elle n’appartient pas à l’obangsaek et son interprétation dépend surtout du contexte visuel contemporain."},
+    {"culture":"Hindouisme","meaning":"Le safran et l’orange sont associés au feu spirituel, à l’ascèse et à la vie religieuse."},
+    {"culture":"Pays-Bas","meaning":"Couleur nationale liée à la maison d’Orange-Nassau."}]},
+  {"name":"Rose","hex":"#E8578A","entries":[
+    {"culture":"France","meaning":"Évoque souvent la douceur, la romance et les arts floraux ; aucune symbolique nationale unique ne s’impose."},
+    {"culture":"Japon","meaning":"Fortement associé aux fleurs de cerisier (sakura), donc à la beauté des saisons et au caractère éphémère."},
+    {"culture":"Corée du Sud","meaning":"Couleur contemporaine souvent utilisée pour exprimer douceur, jeunesse ou romantisme ; son sens varie selon les usages."},
+    {"culture":"Occident","meaning":"Douceur, romance et tendresse ; ses associations ont évolué au fil du temps."},
+    {"culture":"Inde","meaning":"Couleur festive présente dans de nombreuses célébrations et certains mariages."}]},
+  {"name":"Marron","hex":"#7A5230","entries":[
+    {"culture":"France","meaning":"Évoque la terre, le bois, l’artisanat et une esthétique rustique ou naturelle."},
+    {"culture":"Japon","meaning":"Très présent dans les matières naturelles, le bois, les terres et certaines palettes sobres inspirées de la nature."},
+    {"culture":"Corée du Sud","meaning":"Souvent perçu comme une couleur naturelle et terrestre dans les usages contemporains ; pas de code symbolique national unique."},
+    {"culture":"Occident","meaning":"Stabilité, terre, simplicité et proximité avec les matières naturelles."},
+    {"culture":"Inde","meaning":"Peut évoquer l’humilité et les matières terreuses dans certains contextes."}]},
+  {"name":"Gris","hex":"#8A8A82","entries":[
+    {"culture":"France","meaning":"Sobriété, neutralité et modernité ; très présent dans l’architecture, le design et la mode."},
+    {"culture":"Japon","meaning":"Peut participer à une esthétique discrète et raffinée, proche de la sobriété et de l’impermanence du wabi-sabi."},
+    {"culture":"Corée du Sud","meaning":"Couleur neutre fréquente dans le design contemporain ; son interprétation dépend du contexte."},
+    {"culture":"Occident","meaning":"Neutralité, sobriété et modernité ; très utilisé dans le design industriel."},
+    {"culture":"Chine","meaning":"Peut évoquer l’humilité ou l’effacement selon les contextes."}]},
+  {"name":"Doré","hex":"#C9A227","entries":[
+    {"culture":"France","meaning":"Prestige, patrimoine, luxe et distinction ; le doré est aussi très présent dans les arts décoratifs et l’héraldique."},
+    {"culture":"Japon","meaning":"Très présent dans les arts décoratifs, notamment les techniques de laque et les objets cérémoniels ; il évoque la préciosité et l’éclat."},
+    {"culture":"Corée du Sud","meaning":"Associé à la richesse et à la préciosité dans les arts décoratifs ; son usage traditionnel dépend des objets et des périodes."},
+    {"culture":"Chine","meaning":"Associé à la prospérité, à la chance et à l’univers impérial."},
+    {"culture":"Inde","meaning":"Lié à la richesse matérielle et spirituelle et présent dans de nombreuses cérémonies."}]},
+  {"name":"Argenté","hex":"#B7B7AE","entries":[
+    {"culture":"France","meaning":"Évoque la modernité, la technologie et une élégance plus discrète que le doré."},
+    {"culture":"Japon","meaning":"Associé à l’éclat du métal, à la lune et à certaines esthétiques raffinées ; le gris argenté apparaît dans de nombreuses palettes traditionnelles."},
+    {"culture":"Corée du Sud","meaning":"Couleur métallique contemporaine associée à la technologie et à la modernité ; pas de symbolique nationale unique."},
+    {"culture":"Occident","meaning":"Modernité, technologie et élégance discrète."},
+    {"culture":"Asie de l’Est","meaning":"Souvent associé à la pureté et à la préciosité, en complément du doré."}]},
+  {"name":"Turquoise","hex":"#17A398","entries":[
+    {"culture":"France","meaning":"Couleur plutôt décorative et balnéaire, souvent associée à l’eau, à la fraîcheur et à l’évasion."},
+    {"culture":"Japon","meaning":"Les bleus-verts évoquent volontiers l’eau, la nature et certaines palettes saisonnières ; le sens dépend fortement de la nuance."},
+    {"culture":"Corée du Sud","meaning":"Le turquoise moderne se situe entre bleu et vert ; il est surtout associé à la fraîcheur et à la modernité dans le design contemporain."},
+    {"culture":"Cultures amérindiennes (sud-ouest des États-Unis)","meaning":"Pierre sacrée associée à la protection et au lien entre ciel et terre dans plusieurs traditions."},
+    {"culture":"Moyen-Orient","meaning":"Dans certaines traditions, la turquoise et les objets bleus sont associés à une fonction protectrice contre le mauvais œil."}]},
+  {"name":"Indigo","hex":"#3B3A8C","entries":[
+    {"culture":"France","meaning":"Couleur historiquement liée aux teintures et aux textiles ; elle évoque aujourd’hui profondeur, sobriété et élégance."},
+    {"culture":"Japon","meaning":"Couleur artisanale emblématique de l’indigo (ai-zome), particulièrement présente dans les textiles traditionnels."},
+    {"culture":"Corée du Sud","meaning":"Les bleus profonds s’inscrivent dans les palettes traditionnelles ; l’indigo est aussi présent dans l’histoire des teintures textiles d’Asie de l’Est."},
+    {"culture":"Afrique de l’Ouest (pays yoruba)","meaning":"Teinture traditionnelle prestigieuse utilisée notamment dans les textiles adire."},
+    {"culture":"Inde","meaning":"Associé à l’histoire de la culture et du commerce de l’indigotier."}]},
+  {"name":"Corail","hex":"#E8664A","entries":[
+    {"culture":"France","meaning":"Évoque la mer, l’été, la chaleur et une esthétique méditerranéenne dans les usages contemporains."},
+    {"culture":"Japon","meaning":"Les tons corail et rouge-orangé peuvent rappeler les fleurs et les couleurs saisonnières ; le sens dépend de la nuance."},
+    {"culture":"Corée du Sud","meaning":"Couleur contemporaine souvent associée à la chaleur, à la vitalité et à la convivialité."},
+    {"culture":"Méditerranée","meaning":"Le corail est traditionnellement associé à la protection et à la vitalité dans la bijouterie."},
+    {"culture":"Asie du Sud-Est","meaning":"Les tons corail peuvent accompagner des palettes festives liées à la chaleur et à l’abondance."}]},
+  {"name":"Bordeaux","hex":"#7A1F3D","entries":[
+    {"culture":"France","meaning":"Évoque le vin, le patrimoine, la tradition et une élégance plus profonde que le rouge vif."},
+    {"culture":"Japon","meaning":"Les rouges sombres et bordeaux s’intègrent aux palettes traditionnelles et aux vêtements formels ; leur sens dépend du contexte."},
+    {"culture":"Corée du Sud","meaning":"Rouge sombre contemporain souvent associé à l’élégance, à l’intensité ou à l’automne."},
+    {"culture":"Occident","meaning":"Prestige, maturité, chaleur et raffinement dans de nombreux usages graphiques."}]},
+  {"name":"Beige","hex":"#D8C3A5","entries":[
+    {"culture":"France","meaning":"Évoque la sobriété, les matières naturelles, le lin, la pierre et une esthétique discrète."},
+    {"culture":"Japon","meaning":"Les tons écrus et naturels s’accordent avec une esthétique sobre et avec l’importance donnée aux matières et aux saisons."},
+    {"culture":"Corée du Sud","meaning":"Très présent dans les palettes contemporaines minimalistes ; il suggère souvent calme et naturel."},
+    {"culture":"Occident","meaning":"Neutralité chaleureuse, naturel et simplicité."}]},
+  {"name":"Cyan","hex":"#22B8CF","entries":[
+    {"culture":"France","meaning":"Couleur moderne et graphique, souvent associée à l’eau, à la fraîcheur et au numérique."},
+    {"culture":"Japon","meaning":"Les bleus clairs et cyan peuvent évoquer l’eau, le ciel et la fraîcheur saisonnière."},
+    {"culture":"Corée du Sud","meaning":"Couleur contemporaine associée à la fraîcheur, à la technologie et au numérique dans de nombreux usages visuels."},
+    {"culture":"Design contemporain","meaning":"Clarté, fraîcheur et sensation de légèreté ; ce n’est pas une symbolique culturelle universelle."}]},
+  {"name":"Lavande","hex":"#B39DDB","entries":[
+    {"culture":"France","meaning":"Évoque fortement la Provence, les champs de lavande, l’été et un imaginaire méditerranéen."},
+    {"culture":"Japon","meaning":"Le violet clair et les fleurs peuvent évoquer délicatesse, saisonnalité et raffinement ; le sens varie selon la fleur et le contexte."},
+    {"culture":"Corée du Sud","meaning":"Couleur pastel contemporaine souvent associée à la douceur et à la créativité."},
+    {"culture":"Occident","meaning":"Douceur, calme, délicatesse et spiritualité selon les contextes."}]},
+  {"name":"Olive","hex":"#708238","entries":[
+    {"culture":"France","meaning":"Évoque la Méditerranée, les paysages du Sud, l’huile d’olive et une esthétique naturelle."},
+    {"culture":"Japon","meaning":"Les verts sourds et végétaux s’accordent avec les palettes inspirées de la nature et des saisons."},
+    {"culture":"Corée du Sud","meaning":"Vert terreux surtout utilisé dans des palettes contemporaines ou naturelles ; pas de symbolique nationale unique."},
+    {"culture":"Méditerranée","meaning":"Renvoie à l’arbre, à la terre, à la paix et au paysage méditerranéen dans de nombreux usages."}]},
+  {"name":"Marine","hex":"#173B5E","entries":[
+    {"culture":"France","meaning":"Évoque la mer, la Marine nationale, les uniformes et le style marin ; le bleu reste aussi une couleur nationale."},
+    {"culture":"Japon","meaning":"Les bleus profonds évoquent l’océan et les textiles teints à l’indigo dans de nombreux usages."},
+    {"culture":"Corée du Sud","meaning":"Les bleus profonds s’inscrivent dans la famille des bleus traditionnels et contemporains ; le sens dépend du contexte."},
+    {"culture":"Occident","meaning":"Confiance, sérieux et stabilité dans les usages graphiques contemporains."}]},
+  {"name":"Sauge","hex":"#A3B18A","entries":[
+    {"culture":"France","meaning":"Évoque les herbes, le jardin, la nature et une esthétique douce dans le design contemporain."},
+    {"culture":"Japon","meaning":"Les verts désaturés rappellent les végétaux, les paysages et les palettes naturelles."},
+    {"culture":"Corée du Sud","meaning":"Couleur pastel et naturelle très utilisée dans les palettes contemporaines minimalistes."},
+    {"culture":"Design contemporain","meaning":"Calme, naturel et douceur ; association surtout esthétique plutôt que symbolique."}]}
+]

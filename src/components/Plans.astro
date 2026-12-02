@@ -1,0 +1,37 @@
+<section id="tab-plans" class="panel">
+  <div class="panel-head">
+    <h1 data-index="05 · Cadrage">Valeurs de plan &amp; angles de prise de vue</h1>
+    <p>Un mini-simulateur pour visualiser l'échelle des plans (plan général → très gros plan) et les angles de prise de vue (plongée / contre-plongée) sur un mannequin de référence.</p>
+  </div>
+
+  <div class="plans-layout">
+    <div class="plans-side">
+      <h2 class="section-sub" style="margin-top:0;">Échelle des plans</h2>
+      <div class="plan-btn-list" id="planScaleList"></div>
+
+      <h2 class="section-sub">Angle de prise de vue</h2>
+      <div class="plan-btn-list" id="planAngleList"></div>
+    </div>
+
+    <div class="plans-main">
+      <div class="cam-panels">
+        <div class="cam-panel">
+          <div class="cam-panel-label">Vue d'ensemble (position de la fenêtre caméra)</div>
+          <div class="cam-overview-wrap">
+            <svg id="camOverview" viewBox="0 0 300 640" class="cam-svg"></svg>
+          </div>
+        </div>
+        <div class="cam-panel">
+          <div class="cam-panel-label">Moniteur caméra (ce que le plan cadre réellement)</div>
+          <div class="cam-monitor-wrap" id="camMonitorWrap">
+            <svg id="camMonitor" viewBox="0 0 300 640" class="cam-svg"></svg>
+          </div>
+        </div>
+      </div>
+      <div class="plan-info">
+        <div class="plan-info-title" id="planTitle">—</div>
+        <div class="plan-info-desc" id="planDesc">—</div>
+      </div>
+    </div>
+  </div>
+</section>

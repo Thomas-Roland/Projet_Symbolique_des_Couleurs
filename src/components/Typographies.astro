@@ -1,0 +1,56 @@
+<section id="tab-typo" class="panel">
+  <div class="panel-head">
+    <h1 data-index="02 · Typographie">Testeur de polices Google Fonts</h1>
+    <p>Comparez plus de 60 polices Google Fonts avec votre propre texte, vos couleurs de texte et de fond, et testez les graisses et l'italique disponibles.</p>
+  </div>
+
+  <div class="typo-controls">
+    <div class="field">
+      <label for="fontText">Texte de test</label>
+      <input type="text" id="fontText" value="Lorem Ipsum Dolor" />
+    </div>
+    <div class="field">
+      <label for="fontTextColor">Couleur du texte</label>
+      <input type="color" id="fontTextColor" value="#17181C" />
+    </div>
+    <div class="field">
+      <label for="fontBgColor">Couleur de fond</label>
+      <input type="color" id="fontBgColor" value="#FFFFFF" />
+    </div>
+    <div class="field">
+      <label for="fontSearch">Rechercher</label>
+      <input type="text" id="fontSearch" placeholder="Nom de la police…" />
+    </div>
+    <div class="field">
+      <label for="fontCat">Style</label>
+      <select class="sel-input" id="fontCat">
+        <option value="">Tous</option>
+        <option value="sans">Sans-serif</option>
+        <option value="serif">Serif</option>
+        <option value="display">Display</option>
+        <option value="script">Script / manuscrite</option>
+        <option value="monospace">Monospace</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="font-focus" id="fontFocus">
+    <div class="font-focus-top">
+      <div>
+        <h3 id="focusName">—</h3>
+        <span id="focusCat">—</span>
+      </div>
+      <div class="weight-seg" id="weightSeg"></div>
+    </div>
+    <div class="font-focus-sample" id="focusSample">Aa Bb Cc 0123</div>
+    <div class="font-focus-alpha" id="focusAlpha">abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</div>
+    <div class="font-actions">
+      <button class="btn-secondary" id="copyCssBtn">Copier le CSS</button>
+      <button class="btn-secondary" id="copyHtmlBtn">Copier le HTML</button>
+      <button class="btn-secondary" id="downloadFontBtn">Télécharger la police (Google Fonts)</button>
+      <span class="copy-feedback" id="fontCopyFeedback">Copié !</span>
+    </div>
+  </div>
+
+  <div class="font-grid" id="fontGrid"></div>
+</section>

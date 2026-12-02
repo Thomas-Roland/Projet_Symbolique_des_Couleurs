@@ -1,16 +1,26 @@
 ---
+import Base from '../layouts/Base.astro';
+import Topbar from '../components/Topbar.astro';
+import Formes from '../components/Formes.astro';
+import Typographies from '../components/Typographies.astro';
+import Couleurs from '../components/Couleurs.astro';
+import Nuances from '../components/Nuances.astro';
+import Plans from '../components/Plans.astro';
+import UIIcones from '../components/UIIcones.astro';
 ---
+<Base>
+  <Topbar />
+  <main>
+    <Formes />
+    <Typographies />
+    <Couleurs />
+    <Nuances />
+    <Plans />
+    <UIIcones />
+    <p class="foot-note">Atelier Visuel — outil de référence graphique. Les formes sont générées en SVG vectoriel ; les significations culturelles des couleurs sont des repères généraux qui peuvent varier selon les contextes et les régions ; le mannequin du simulateur de plans est une silhouette générique, non représentative d'une personne réelle.</p>
+  </main>
+</Base>
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<script>
+  import '../scripts/main.js';
+</script>

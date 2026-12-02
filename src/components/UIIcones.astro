@@ -1,0 +1,154 @@
+<section id="tab-ui" class="panel">
+  <div class="panel-head">
+    <h1 data-index="06 · Interfaces">UI &amp; Icônes</h1>
+    <p>Explorez les styles Material Design, les icônes déjà présentes dans l'atelier et un catalogue Material complet. Les familles classiques et Material Symbols sont disponibles avec leurs variantes visuelles et réglages.</p>
+  </div>
+
+  <h2 class="section-sub" style="margin-top:0;">Styles d'interface</h2>
+  <div class="style-grid" id="styleGrid">
+    <div class="style-card">
+      <div class="style-stage material" data-style="material"></div>
+      <div class="style-meta">
+        <h3>Material Design 3</h3>
+        <p>Surfaces "tonales" colorées, coins très arrondis et légère élévation (ombre douce). Le langage visuel de Google/Android.</p>
+      </div>
+    </div>
+    <div class="style-card">
+      <div class="style-stage liquidglass" data-style="liquidglass"></div>
+      <div class="style-meta">
+        <h3>Liquid Glass</h3>
+        <p>Verre dépoli très translucide, reflets subtils et formes arrondies fluides. Le langage visuel introduit par Apple (iOS / visionOS).</p>
+      </div>
+    </div>
+    <div class="style-card">
+      <div class="style-stage glass" data-style="glass"></div>
+      <div class="style-meta">
+        <h3>Glassmorphism</h3>
+        <p>Cartes semi-transparentes avec flou d'arrière-plan (backdrop-blur) sur fond dégradé coloré et bordures fines lumineuses.</p>
+      </div>
+    </div>
+    <div class="style-card">
+      <div class="style-stage neu" data-style="neu"></div>
+      <div class="style-meta">
+        <h3>Neumorphism</h3>
+        <p>Éléments moulés dans la même couleur que le fond, avec deux ombres opposées pour un effet de relief doux ("soft UI").</p>
+      </div>
+    </div>
+    <div class="style-card">
+      <div class="style-stage flatmin" data-style="flatmin"></div>
+      <div class="style-meta">
+        <h3>Flat / Minimal</h3>
+        <p>Aplats de couleur unie, aucune ombre ni dégradé, contraste net. Le style le plus sobre et le plus universel.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-sub">Bibliothèques &amp; catégories</h2>
+  <div class="ui-library-bar" id="uiLibraryBar">
+    <button class="ui-library-btn active" data-library="all">Toutes</button>
+    <button class="ui-library-btn" data-library="material">Material Design — Icons + Symbols</button>
+    <button class="ui-library-btn" data-library="liquid-glass">Liquid Glass</button>
+    <button class="ui-library-btn" data-library="atelier">Atelier</button>
+  </div>
+  <div class="ui-category-bar" id="uiCategoryBar"></div>
+  <div class="liquid-library" id="liquidLibrary" hidden>
+    <div class="liquid-library-head">
+      <div><strong>Bibliothèque Liquid Glass</strong><span>Composants de navigation, actions, contrôles et surfaces inspirés du système Liquid Glass d’Apple.</span></div>
+      <div class="liquid-variant"><button class="active" data-variant="regular">Regular</button><button data-variant="clear">Clear</button></div>
+    </div>
+    <div class="liquid-grid" id="liquidGrid"></div>
+  </div>
+
+  <h2 class="section-sub">Bibliothèque d'icônes Atelier</h2>
+  <div class="formes-layout">
+    <div>
+      <div class="toolrow">
+        <input type="text" class="search-input" id="iconSearch" placeholder="Rechercher une icône (ex. cœur, cloche, panier…)" />
+      </div>
+      <div class="toolrow" id="iconCats"></div>
+      <div class="shape-grid" id="iconGrid"></div>
+      <p class="count-label" id="iconCount"></p>
+    </div>
+    <aside class="editor">
+      <div class="editor-preview" id="iconEditorPreview"></div>
+      <h2 id="iconEditorName">—</h2>
+      <div class="shape-name" id="iconEditorCat">—</div>
+
+      <div class="field">
+        <label for="iconColor">Couleur de l'icône</label>
+        <input type="color" id="iconColor" value="#2A46FF" />
+      </div>
+
+      <div class="field">
+        <label>Fond</label>
+        <div class="seg" id="iconBgSeg">
+          <button data-bg="transparent" class="active">Transparent</button>
+          <button data-bg="#FFFFFF">Blanc</button>
+          <button data-bg="#111111">Noir</button>
+        </div>
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="iconSize">Taille export (px)</label>
+          <input type="number" class="num-input" id="iconSize" value="512" min="32" max="4000" step="32" />
+        </div>
+        <div class="field">
+          <label for="iconFormat">Format</label>
+          <select class="sel-input" id="iconFormat">
+            <option value="svg">SVG</option>
+            <option value="png">PNG</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="iconDownloadBtn">Télécharger</button>
+    </aside>
+  </div>
+
+  <div class="material-studio" id="materialStudio">
+    <div class="material-toolbar">
+      <input type="text" class="search-input" id="materialSearch" placeholder="Rechercher dans tout Material (ex. home, favorite, camera…)" aria-label="Rechercher une icône Material" />
+      <div class="material-seg" id="materialFamilySeg" aria-label="Rendu Material">
+        <button class="active" data-family="symbols">Symbols</button>
+        <button data-family="icons">Icons classique</button>
+      </div>
+      <div class="material-seg" id="materialStyleSeg" aria-label="Style">
+        <button class="active" data-style="outlined">Outlined</button>
+        <button data-style="filled">Filled</button>
+        <button data-style="rounded">Rounded</button>
+        <button data-style="sharp">Sharp</button>
+        <button data-style="twotone">Two Tone</button>
+      </div>
+    </div>
+    <div class="material-category-bar" id="materialCategoryBar" aria-label="Catégories Material"></div>
+    <div class="material-controls">
+      <span class="material-axis-note" id="materialAxisNote">Axes Symbols</span>
+      <label class="material-control">Taille <input id="materialSize" type="range" min="20" max="96" value="36" /></label>
+      <label class="material-control">Graisse <input id="materialWeight" type="range" min="100" max="700" step="100" value="400" /></label>
+      <label class="material-control">Remplissage <input id="materialFill" type="range" min="0" max="1" step="1" value="0" /></label>
+      <label class="material-control">Grade <input id="materialGrade" type="range" min="-50" max="200" step="25" value="0" /></label>
+      <label class="material-control">Optique <input id="materialOpsz" type="range" min="20" max="48" value="24" /></label>
+    </div>
+    <div class="material-browse-toolbar" aria-label="Affichage du catalogue Material">
+      <span class="material-count-badge">300+ icônes Material</span>
+      <button type="button" class="btn-secondary material-page-btn active" data-limit="320">Afficher 320</button>
+      <button type="button" class="btn-secondary material-page-btn" data-limit="640">Afficher 640</button>
+      <button type="button" class="btn-secondary material-page-btn" data-limit="all">Afficher tout</button>
+      <span class="material-status" id="materialStatus">Chargement du catalogue…</span>
+    </div>
+    <div class="material-grid" id="materialGrid"></div>
+    <div class="material-detail">
+      <div class="material-detail-preview" id="materialDetailPreview"></div>
+      <div class="material-detail-info">
+        <h3 id="materialDetailName">Aucune icône sélectionnée</h3>
+        <p id="materialDetailMeta">Choisissez une icône pour régler son style et la copier.</p>
+        <div class="material-actions">
+          <button class="btn-secondary" id="materialCopyName">Copier le nom</button>
+          <button class="btn-secondary" id="materialCopyHtml">Copier le HTML</button>
+          <button class="btn-secondary" id="materialDownloadSvg">Exporter SVG</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
